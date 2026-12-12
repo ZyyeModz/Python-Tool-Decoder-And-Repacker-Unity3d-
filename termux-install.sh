@@ -7,7 +7,9 @@ DIR="$HOME/Unity3D-Decoder-Repacker"
 pkg update -y
 pkg install -y git python
 
-if [ -d "$DIR/.git" ]; then
+if [ -d ".git" ] && [ -f "rancy_unity3d_tool.py" ]; then
+  DIR="$PWD"
+elif [ -d "$DIR/.git" ]; then
   echo "[*] Updating existing checkout..."
   git -C "$DIR" pull --ff-only
 else
