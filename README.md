@@ -21,6 +21,19 @@ A Python command-line utility for inspecting and repacking selected Unity-relate
 - Python 3.8 or newer
 - Standard library only; no third-party packages are required.
 
+## Install on Android (Termux)
+
+Install [Termux](https://github.com/termux/termux-app), open it, then run:
+
+```bash
+pkg update -y && pkg install -y git python
+git clone https://github.com/ZyyeModz/Python-Tool-Decoder-And-Repacker-Unity3d-.git
+cd Python-Tool-Decoder-And-Repacker-Unity3d-
+bash termux-install.sh
+```
+
+The installer checks for Python and Git, clones or updates the repository, then launches the menu. No root access or third-party Python packages are required.
+
 ## Run
 
 Start the interactive menu:
